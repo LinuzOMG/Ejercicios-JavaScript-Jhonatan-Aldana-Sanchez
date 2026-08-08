@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 13</title>
+</head>
+
+<body>
+
+    <script>
+
+        let n = parseInt(prompt("Ingrese el nivel de triaje"));
+
+        switch (n) {
+
+            case 1:
+                alert("Resucitacion\nColor: Rojo\nAtencion inmediata");
+                break;
+
+            case 2:
+                alert("Emergencia\nColor: Naranja\nHasta 15 minutos");
+                break;
+
+            case 3:
+                alert("Urgencia\nColor: Amarillo\nHasta 60 minutos");
+                break;
+
+            case 4:
+                alert("Urgencia menor\nColor: Verde\nHasta 120 minutos");
+                break;
+
+            case 5:
+                alert("Sin urgencia\nColor: Azul\nHasta 240 minutos");
+                break;
+
+            default:
+                alert("Nivel no valido");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

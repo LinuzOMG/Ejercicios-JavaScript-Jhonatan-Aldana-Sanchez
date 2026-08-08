@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 11</title>
+</head>
+<body>
+
+<script>
+
+let saldo = 500000;
+
+let op = parseInt(prompt("1. Consultar saldo\n2. Depositar\n3. Retirar\n4. Salir"));
+
+switch(op){
+
+    case 1:
+        alert("Su saldo es: $" + saldo);
+        break;
+
+    case 2:
+
+        let dep = parseFloat(prompt("Cuanto va a depositar"));
+
+        saldo = saldo + dep;
+
+        alert("Nuevo saldo: $" + saldo);
+
+        break;
+
+    case 3:
+
+        let ret = parseFloat(prompt("Cuanto va a retirar"));
+
+        if(ret <= saldo){
+
+            saldo = saldo - ret;
+            alert("Retiro realizado\nSaldo: $" + saldo);
+
+        }else{
+
+            alert("No tiene saldo suficiente");
+
+        }
+
+        break;
+
+    case 4:
+
+        alert("Gracias por usar el cajero");
+
+        break;
+
+    default:
+
+        alert("Opcion no valida");
+
+}
+
+</script>
+
+</body>
+</html>

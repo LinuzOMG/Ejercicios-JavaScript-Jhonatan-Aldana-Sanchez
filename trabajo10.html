@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 10</title>
+</head>
+
+<body>
+
+    <script>
+
+        let v = prompt("Tipo de vehiculo (M, A, C)").toUpperCase();
+        let h = parseInt(prompt("Horas"));
+
+        switch (v) {
+
+            case "M":
+                alert("Vehiculo: Moto\nTotal: $" + (h * 2000));
+                break;
+
+            case "A":
+                alert("Vehiculo: Auto\nTotal: $" + (h * 4000));
+                break;
+
+            case "C":
+                alert("Vehiculo: Camion\nTotal: $" + (h * 8000));
+                break;
+
+            default:
+                alert("Tipo no valido");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

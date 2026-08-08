@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 14</title>
+</head>
+
+<body>
+
+    <script>
+
+        let op = parseInt(prompt("1. Metros a Kilometros\n2. Kilogramos a Libras\n3. Celsius a Fahrenheit"));
+
+        let v = parseFloat(prompt("Ingrese el valor"));
+
+        switch (op) {
+
+            case 1:
+
+                alert("Resultado: " + (v / 1000) + " km");
+
+                break;
+
+            case 2:
+
+                alert("Resultado: " + (v * 2.2046) + " lb");
+
+                break;
+
+            case 3:
+
+                let f = (v * 9 / 5) + 32;
+
+                alert("Resultado: " + f + " F");
+
+                break;
+
+            default:
+
+                alert("Opcion no valida");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

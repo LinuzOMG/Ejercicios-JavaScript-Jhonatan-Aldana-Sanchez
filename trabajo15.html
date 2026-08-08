@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 15</title>
+</head>
+
+<body>
+
+    <script>
+
+        let op = parseInt(prompt("1. Ataque rapido\n2. Ataque pesado\n3. Curacion"));
+
+        let e = prompt("Estado del enemigo (Defensa Activa o Normal)");
+
+        switch (op) {
+
+            case 1:
+
+                let d1 = 20;
+
+                if (e == "Defensa Activa") {
+
+                    d1 = d1 / 2;
+
+                }
+
+                alert("Daño realizado: " + d1);
+
+                break;
+
+            case 2:
+
+                let d2 = 45;
+
+                if (e == "Defensa Activa") {
+
+                    d2 = d2 / 2;
+
+                }
+
+                alert("Daño realizado: " + d2);
+
+                break;
+
+            case 3:
+
+                alert("Recuperaste 30 puntos de vida");
+
+                break;
+
+            default:
+
+                alert("Opcion incorrecta");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

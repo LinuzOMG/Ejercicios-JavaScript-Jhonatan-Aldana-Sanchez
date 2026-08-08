@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 8</title>
+</head>
+
+<body>
+
+    <script>
+
+        let t = parseFloat(prompt("Ingrese el total de la compra"));
+        let c = prompt("Categoria (V, F, N)").toUpperCase();
+
+        let d = 0;
+        let f = 0;
+
+        switch (c) {
+
+            case "V":
+                d = t * 0.20;
+                f = t - d;
+                alert("Descuento: $" + d + "\nTotal: $" + f);
+                break;
+
+            case "F":
+                d = t * 0.10;
+                f = t - d;
+                alert("Descuento: $" + d + "\nTotal: $" + f);
+                break;
+
+            case "N":
+                alert("No tiene descuento\nTotal: $" + t);
+                break;
+
+            default:
+                alert("Categoria no valida");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

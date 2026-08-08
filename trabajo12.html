@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 12</title>
+</head>
+
+<body>
+
+    <script>
+
+        let cod = parseInt(prompt("101 Agua\n102 Gaseosa\n103 Energizante"));
+        let dinero = parseFloat(prompt("Ingrese el dinero"));
+
+        switch (cod) {
+
+            case 101:
+
+                if (dinero >= 2000) {
+
+                    alert("Agua entregada\nCambio: $" + (dinero - 2000));
+
+                } else {
+
+                    alert("Dinero insuficiente");
+
+                }
+
+                break;
+
+            case 102:
+
+                if (dinero >= 3500) {
+
+                    alert("Gaseosa entregada\nCambio: $" + (dinero - 3500));
+
+                } else {
+
+                    alert("Dinero insuficiente");
+
+                }
+
+                break;
+
+            case 103:
+
+                if (dinero >= 5000) {
+
+                    alert("Energizante entregado\nCambio: $" + (dinero - 5000));
+
+                } else {
+
+                    alert("Dinero insuficiente");
+
+                }
+
+                break;
+
+            default:
+
+                alert("Codigo incorrecto");
+
+        }
+
+    </script>
+
+</body>
+
+</html>

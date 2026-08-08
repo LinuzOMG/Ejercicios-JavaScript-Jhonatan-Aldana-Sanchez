@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 6</title>
+</head>
+
+<body>
+
+    <script>
+
+        let n1 = parseFloat(prompt("Ingrese el primer numero"));
+        let n2 = parseFloat(prompt("Ingrese el segundo numero"));
+        let op = prompt("Ingrese el operador (+,-,*,/)");
+
+        switch (op) {
+
+            case "+":
+                alert("Resultado: " + (n1 + n2));
+                break;
+
+            case "-":
+                alert("Resultado: " + (n1 - n2));
+                break;
+
+            case "*":
+                alert("Resultado: " + (n1 * n2));
+                break;
+
+            case "/":
+
+                if (n2 == 0) {
+                    alert("No se puede dividir entre 0");
+                } else {
+                    alert("Resultado: " + (n1 / n2));
+                }
+
+                break;
+
+            default:
+                alert("Operador no valido");
+
+        }
+
+    </script>
+
+</body>
+
+</html>
